@@ -1,3 +1,7 @@
-title: Michael Security Research
+title: Mihael Baazov | Security Research
 description: Vulnerability research and analysis
 theme: minima
+
+# Serve the portfolio from index.html while preserving the previous homepage source.
+exclude:
+  - index.md
