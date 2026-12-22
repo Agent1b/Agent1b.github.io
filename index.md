@@ -4,7 +4,7 @@ title: Home
 ---
 
 Welcome! 
-I'm Michael Baazov, I do independent security research with a focus on Windows\android\linux internals and vulnerability analysis.
+I’m Mihael Baazov. I write about Windows and Linux security and how I test detections in my lab.
 
 This site is where I publish technical writeups and findings.
 Everything here is conducted in isolated lab environments with proper authorization, and published after patches are available.

@@ -104,7 +104,8 @@ time .ico{width:16px;height:16px;stroke-width:1.65}
 .meta i,.location span{width:3px;height:3px;border-radius:6px;background:#5c6677}
 .external,.back{width:38px;height:38px;display:grid;place-items:center;border:1px solid #303844;border-radius:50%;color:var(--secondary)}
 .external .ico{width:18px;height:18px}
-.cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mint{--c:#60dcce;--rgb:96,220,206}
+@media(min-width:1280px){.cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.cards .project-body{padding:21px 19px 22px}.cards h3{font-size:clamp(18px,1.38vw,20px)}}
 .project{display:flex;flex-direction:column}
 .sketch{position:relative;height:clamp(125px,12.25vw,174px);background:radial-gradient(ellipse at center,rgba(var(--rgb),.08),transparent 72%),#0b111a;overflow:hidden;border-bottom:1px solid var(--line);color:var(--c)}
 .sketch:before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#9cbbe442 .8px,transparent .94px) 50% 50%/15px 15px;mask-image:linear-gradient(transparent,#000b 25%,#000b 75%,transparent)}
