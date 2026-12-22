@@ -39,7 +39,7 @@
    clearTimeout(timer);copy.classList.toggle('copied',ok);msg.textContent=ok?'Email copied':'Email selected. Copy it from the selection.';
    timer=setTimeout(()=>{msg.textContent='';copy.classList.remove('copied')},2600)
  });
- const hero=$('.hero'),visual=$('.knot'),motion=matchMedia('(prefers-reduced-motion:no-preference) and (pointer:fine) and (min-width:761px)');
+ const hero=$('.hero'),visual=$('.current'),motion=matchMedia('(prefers-reduced-motion:no-preference) and (pointer:fine) and (min-width:761px)');
  hero.addEventListener('pointermove',e=>{if(!motion.matches)return;
    let b=hero.getBoundingClientRect();
    visual.style.setProperty('--x',((e.clientX-b.left)/b.width-.5)*16+'px');
